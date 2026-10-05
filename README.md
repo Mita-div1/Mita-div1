@@ -57,15 +57,14 @@
 <h3 align="center">📊 GitHub Stats & Streak</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.gift/api?username=mita-div1&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mita-div1&show_icons=true&theme=radical" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.gift/api/top-langs?username=mita-div1&layout=compact&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mita-div1&layout=compact&theme=radical" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mita-div1&theme=radical" />
 </p>
-
 
