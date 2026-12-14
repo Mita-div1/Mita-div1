@@ -4,7 +4,10 @@
   <img src="./moumita_github_banner_text_and_skill_drop_slow_contact.gif.gif" width="100%" alt="Moumita Bala - Full Stack Developer" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Moumita Bala</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=45&pause=500&color=268BFF&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Hi+%F0%9F%91%8B%2C+I'm+Moumita+Bala" alt="Hi 👋, I'm Moumita Bala" />
+</h1>
+
 <h3 align="center">A passionate web developer on a mission to build meaningful tools for society.</h3>
 
 - 🔭 I’m currently working on **Web Development Projects**
