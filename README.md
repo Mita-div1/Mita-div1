@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="./moumita-banner.gif" width="100%" alt="Moumita Bala - Full Stack Developer" />
+  <img src="./moumita_github_banner_text_and_skill_drop_slow_contact.gif.gif" width="100%" alt="Moumita Bala - Full Stack Developer" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Moumita Bala</h1>
