@@ -1,6 +1,8 @@
 
 
-<img width="1672" height="676" alt="a6212988-563d-4ae8-be6c-b075f7bc3b4d" src="https://github.com/user-attachments/assets/7426ffd6-45f1-440e-ac6a-7a4afe0e84f5" />
+<p align="center">
+  <img src="./moumita-banner.gif" width="100%" alt="Moumita Bala - Full Stack Developer" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Moumita Bala</h1>
 <h3 align="center">A passionate web developer on a mission to build meaningful tools for society.</h3>
