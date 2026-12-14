@@ -7,9 +7,11 @@
 
 
 
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=650&pause=1500&color=268BFF&center=true&vCenter=true&repeat=true&width=700&height=60&deleteSpeed=350&lines=Hi+%F0%9F%91%8B%2C+I'm+Moumita+Bala" alt="Hi, I'm Moumita Bala" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=650&pause=1000&color=268BFF&center=true&vCenter=true&repeat=true&width=700&height=60&deleteSpeed=350&lines=Hi+%F0%9F%91%8B%2C+I'm+Moumita+Bala" alt="Hi, I'm Moumita Bala" />
 </h1>
+
 
 
 
